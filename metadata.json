@@ -1,0 +1,6 @@
+{
+  "name": "The Woman in Apartment 407",
+  "description": "An immersive vertical horror film and interactive thriller experience centered around the mystery of Apartment 407.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
